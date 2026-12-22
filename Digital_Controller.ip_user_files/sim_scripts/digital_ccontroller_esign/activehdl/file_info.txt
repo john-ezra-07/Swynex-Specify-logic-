@@ -1,0 +1,2 @@
+digital_ccontroller_esign.v,verilog,xil_defaultlib,../../../bd/digital_ccontroller_esign/sim/digital_ccontroller_esign.v,incdir="C:/AMDDesignTools/2026.1/Vivado/data/rsb/busdef"
+glbl.v,Verilog,xil_defaultlib,glbl.v

@@ -1,0 +1,22 @@
+Time resolution is 1 ps
+A B C D | Expected | Actual | Result
+0 0 0 0 | 0 | 0 | PASS
+0 0 0 1 | 0 | 0 | PASS
+0 0 1 0 | 0 | 0 | PASS
+0 0 1 1 | 0 | 0 | PASS
+0 1 0 0 | 0 | 0 | PASS
+0 1 0 1 | 0 | 0 | PASS
+0 1 1 0 | 0 | 0 | PASS
+0 1 1 1 | 1 | 1 | PASS
+1 0 0 0 | 0 | 0 | PASS
+1 0 0 1 | 0 | 0 | PASS
+1 0 1 0 | 0 | 0 | PASS
+1 0 1 1 | 0 | 0 | PASS
+1 1 0 0 | 0 | 0 | PASS
+1 1 0 1 | 0 | 0 | PASS
+1 1 1 0 | 0 | 0 | PASS
+1 1 1 1 | 0 | 0 | PASS
+------------------------------
+Total errors = 0
+ALL TESTS PASSED
+$finish called at time : 160 ns : File "D:/Digital_Controller/digital_controller_tb.v" Line 46

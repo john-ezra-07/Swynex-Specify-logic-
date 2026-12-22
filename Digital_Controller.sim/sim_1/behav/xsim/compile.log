@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Digital_Controller/digital_controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module digital_controller
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Digital_Controller/digital_controller_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module digital_controller_tb
